@@ -1,0 +1,21 @@
+---
+################################################################################
+#
+#   CONFIGURATIONS
+#
+#   - Nest keys where appropriate, and sort alphabetically for easier parsing.
+#
+################################################################################
+IPs:
+  node0: 192.168.37.131
+
+peers_p2p_port:
+  node0: 9000
+
+max_pool: 10
+log_level: 3
+batch_size: 300
+timer_config: 10000
+round: 100
+faulty_number: 0
+protocol: JellyFish

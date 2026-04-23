@@ -1,0 +1,8 @@
+[Remora]
+node0 ansible_ssh_host=192.168.37.131
+
+
+[Remora:vars]
+ansible_ssh_user=taro
+ansible_ssh_pass=1234
+ansible_ssh_port=22
